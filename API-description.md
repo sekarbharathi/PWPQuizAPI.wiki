@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: The Quiz API is a tool for managing and using quizzes in a structured way. It provides functionalities to query, update, and manage quizzes within the system. It helps store quiz data, allows users to retrieve it, and lets authorized administrators make changes.
+:pencil2: The Quiz API is a tool for managing and using quizzes in a structured way. It provides functionalities to query, update, and manage quizzes within the system. The API structure the quiz into categories, each containing multiple quizzes, which in turn consist of multiple questions with associated answer choices and correct answers.
+
+The API allow users to access quizzes while on allow authorized entitties to edit/updating the quiz ensuring security.
 
 ### Motivation
 Quizzes are a great way to help people learn by testing their knowledge and analyzing what they’ve studied. This API is designed to support active learning by  providing quizzes on different topics while managing quizzes and having a clear system in place. 
@@ -128,52 +130,41 @@ This section is important because it outlines the concepts that you will later i
 
 ### Quiz Category
    
-Quizzes are categorized by a specific topic or subject.
+All quizzes belong to one or more categories, based on the subject.
 
 #### Attributes
 
 Name: The title of the category (e.g., "Programmable Web Project," "Mobile Computing").
 
-Level Range: Minimum and maximum difficulty levels of quizzes in the category (e.g., 1–5).
-
 #### Relationships
-A category can contain one or more quizzes.
+A category can contain one or more quizzes. A quiz can have one or more categories
 
 ### Quiz
-Multiple-choice questions with options and correct answers.
+A quiz consist of multipole-choice questions.
 
 #### Attributes
 
-Question
+Titile: name of the quiz.
 
-A list of answer choices.
+Description: Brief explanation of the quiz topic.
 
-The correct option(s) among the choices.
-
-Difficulty level
-
-Specifies whether the quiz is available to a specific group of users.
 
 #### Relationships
 
-A quiz question belongs to one category.
+A quiz question belongs to one or more categories.
 
-### Authentication 
-An authenticated user with an access to manage quizzes and categories.
+A quiz contains one or more questions
+
+### Question
+A question is an item in a quiz that test the user's knowledge.
 
 #### Attributes
+Text: The question statement.
+Answer choices: List of all possible answers.
+Correct answers: One or more correct options.
+Difficulty level: Specify the complexity of the question ( From 1 to 10)
 
-Role: Specifies the level of access (e.g., "admin").
 
-#### Responsibilities
-
-Can create, edit, or delete categories and quizzes.
- 
-### User
-An user accessing the quizzes to participate in the learning system.
-
-#### Responsibilities
-Users can access quizzes  but cannot modify them.
 
 
 ![image](https://github.com/user-attachments/assets/9359293e-e4c6-49fb-ad6b-2275639accee)
