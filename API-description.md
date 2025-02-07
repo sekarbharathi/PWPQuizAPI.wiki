@@ -129,42 +129,37 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: The Quiz API is designed for managing quizzes and their associated categories.
 
 ### Quiz Category
-   
-All quizzes belong to one or more categories, based on the subject.
+All quizzes are assigned to one or more categories based on their subject matter.
 
-#### Attributes
+#### Attributes:
+- **Name**: The title of the category (e.g., "Programmable Web Project", "Mobile Computing").
 
-Name: The title of the category (e.g., "Programmable Web Project," "Mobile Computing").
-
-#### Relationships
-A category can contain one or more quizzes. A quiz can have one or more categories
+#### Relationships:
+- A **category** can contain one or more **quizzes**.
+- A **quiz** can belong to one or more **categories**.
 
 ### Quiz
-A quiz consist of multipole-choice questions.
+A quiz consists of multiple-choice questions that assess a user's knowledge.
 
-#### Attributes
+#### Attributes:
+- **Title**: The name of the quiz.
+- **Description**: A brief explanation of the quiz topic.
 
-Titile: name of the quiz.
-
-Description: Brief explanation of the quiz topic.
-
-
-#### Relationships
-
-A quiz question belongs to one or more categories.
-
-A quiz contains one or more questions
+#### Relationships:
+- A **quiz** belongs to one or more **categories**.
+- A **quiz** contains one or more **questions**.
 
 ### Question
-A question is an item in a quiz that test the user's knowledge.
+A question is an item in a quiz designed to evaluate a user's understanding of a specific topic.
 
-#### Attributes
-Text: The question statement.
-Answer choices: List of all possible answers.
-Correct answers: One or more correct options.
-Difficulty level: Specify the complexity of the question ( From 1 to 10)
+#### Attributes:
+- **Text**: The question statement.
+- **Answer Choices**: A list of all possible answers.
+- **Correct Answers**: One or more correct options.
+- **Difficulty Level**: Specifies the complexity of the question (ranging from 1 to 10).
 
-
+#### Relationships:
+- A **question** belongs to one or more **quizzes**.
 
 
 ![image](https://github.com/user-attachments/assets/9359293e-e4c6-49fb-ad6b-2275639accee)
