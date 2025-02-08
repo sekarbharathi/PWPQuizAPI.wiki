@@ -73,30 +73,17 @@ Quizzes are a great way to help people learn by testing their knowledge and anal
     
     3.Ensuring only authorized people can make changes to the quizzes.
 
+#### Relation Between Questions and Quizzes
+
+A quiz is a collection of questions that are designed to assess a user’s knowledge on a specific topic or category. Each quiz may have multiple questions, and each question has several possible answer choices. Users can interact with these questions by selecting one or more answers, and the system verifies if the selected answer is correct or not.
+
 ### Structure of the Quiz API
-Quizzes are organized into categories and levels to serve to users and their difficulty preferences.
 
-Each quiz contains a multiple-choice question, multiple options for answers and one or more correct answers. 
-
-### Role in the Larger System
-#### Accessibility and Security
-A separate authentication system is used to control the access to the Quiz API. 
-Entities with admin access level are authorized to do the below functions.
-
-    Add new quizzes.
-    
-    Update existing quizzes.
-    
-    Delete quizzes. 
-
-#### Recommendation System
-Suggests quizzes to users based on what they’ve done so far.
-
-#### User Interface
-Web application that show quizzes to users.
-
-#### Data consistency
-Quizzes are complete with clear questions, options, and answers.
+#### Questions: Each quiz consists of a set of questions that are related to a specific topic within the quiz’s category.
+#### Quizzes: A quiz is a collection of questions within a category. Multiple quizzes can exist under a single category to cover different aspects of the same topic.
+#### Categories: Categories play a crucial role in organizing quizzes by their topics, such as Science, History, or Geography. They help users select quizzes that match their interests and knowledge level. Categories can also define the difficulty level (easy, medium, hard), making it easier for users to pick quizzes according to their learning needs.
+#### Categorization: Quizzes are grouped under categories, helping users quickly find quizzes relevant to their interests.
+#### Difficulty Levels: Categories can also include quizzes of different difficulty levels to cater to a range of users, from beginners to experts.
 
 
 ---
