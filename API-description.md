@@ -162,7 +162,7 @@ A question is an item in a quiz designed to evaluate a user's understanding of a
 - A **question** belongs to one or more **quizzes**.
 
 
-![image](https://github.com/user-attachments/assets/9359293e-e4c6-49fb-ad6b-2275639accee)
+![APIChart](https://github.com/user-attachments/assets/462c381f-3651-4045-a33a-edc60b04447c)
 
 
 ---
