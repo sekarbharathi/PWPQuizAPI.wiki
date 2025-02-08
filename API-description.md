@@ -299,6 +299,8 @@ Website https://quizapp.yashshrestha.net/
 This is a simple JavaScript Quiz App that fetches questions from the Open Trivia Database API, allowing users to select quiz categories, difficulty levels, and view their score at the end.
 
 Features:
+
+
 Users can choose a quiz category.
 
 
