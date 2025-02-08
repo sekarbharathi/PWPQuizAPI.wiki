@@ -238,27 +238,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: 
-### Trivia API
 
-The Open Trivia Database API is a free API that provides questions across various topics. It allows users to fetch  questions by category and difficulty level, making it similar to the functionality we intend to offer with our Quiz API.
-
-#### Functionality
-
-Retrieve trivia questions by specific categories. 
-
-Filter by difficulty of the questions.
-
-Multiple-choice questions with options.
-
-#### API Type
-
-This is a REST API because it only supports Read operations like retrieving questions and does not involve data creation or modification.
-
-The API uses HTTP GET requests to fetch quiz data.
-
-#### Example Client
-
-Trivia quiz apps often use this API. They retrieve questions based on the user's selected category and difficulty and display them in a quiz format.
 
 ### Quizlet 
 
@@ -276,9 +256,62 @@ API allows users to retrieve sets by keyword, difficulty, and more.
 
 The Quizlet API is a REST API which supports Create, Read, Update, and Delete operations.
 
+Website https://quizapp.yashshrestha.net/
+
+This is a simple JavaScript Quiz App that fetches questions from the Open Trivia Database API, allowing users to select quiz categories, difficulty levels, and view their score at the end.
+
+Features:
+Users can choose a quiz category.
+Users can select the difficulty (easy, medium, hard).
+Users can navigate through questions using "Next" and "Previous" buttons.
+After answering, if the user answers incorrectly, the correct answer is shown.
+Users cannot move to the next question without selecting an answer.
+At the end of the quiz, the user sees their total score.
+
+### Trivia API
+
+The Open Trivia Database API is a free REST API that provides a vast collection of trivia questions across various topics. It allows users to fetch questions by category and difficulty, making it similar to the functionality we intend to offer with our Quiz API.
+
+### Documentation
+https://opentdb.com/api_config.php
+
+### API Type
+The API supports only HTTP GET requests for retrieving quiz data.
+
+### API endpoint
+#### Basic Request (10 Questions):
+https://opentdb.com/api.php?amount=10
+
+#### Fetch 10 Questions from Science Category:
+https://opentdb.com/api.php?amount=10&category=17
+
+#### Fetch 10 Questions from Science Category:
+https://opentdb.com/api.php?amount=5&difficulty=hard
+
+#### Functionality
+
+Retrieve Trivia Questions: Fetch trivia questions by specifying the number of questions (amount parameter).
+
+Filter by Category: Select questions from a specific category using the category parameter.
+
+Filter by Difficulty: Choose difficulty levels (easy, medium, hard) using the difficulty parameter.
+
+Multiple-choice and True/False Questions: Supports both multiple-choice and true/false questions.
+
 #### Example Client
 
-The Quizlet API is used by mobile and web apps designed for learning, where users can practice with flashcards or quizzes across different subjects.
+Website https://quizapp.yashshrestha.net/
+
+This is a simple JavaScript Quiz App that fetches questions from the Open Trivia Database API, allowing users to select quiz categories, difficulty levels, and view their score at the end.
+
+Features:
+Users can choose a quiz category.
+Users can select the difficulty (easy, medium, hard).
+Users can navigate through questions using "Next" and "Previous" buttons.
+After answering, if the user answers incorrectly, the correct answer is shown.
+Users cannot move to the next question without selecting an answer.
+At the end of the quiz, the user sees their total score.
+
 
 AI Usage - Used ChatGPT for redefining and formatting our content.
 
