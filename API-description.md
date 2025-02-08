@@ -80,9 +80,17 @@ A quiz is a collection of questions that are designed to assess a user’s knowl
 ### Structure of the Quiz API
 
 **Questions:** Each quiz consists of a set of questions that are related to a specific topic within the quiz’s category.
+
+
 **Quizzes:** A quiz is a collection of questions within a category. Multiple quizzes can exist under a single category to cover different aspects of the same topic.
+
+
 **Categories:** Categories play a crucial role in organizing quizzes by their topics, such as Science, History, or Geography. They help users select quizzes that match their interests and knowledge level. Categories can also define the difficulty level (easy, medium, hard), making it easier for users to pick quizzes according to their learning needs.
+
+
 **Categorization:** Quizzes are grouped under categories, helping users quickly find quizzes relevant to their interests.
+
+
 **Difficulty Levels:** Categories can also include quizzes of different difficulty levels to cater to a range of users, from beginners to experts.
 
 
