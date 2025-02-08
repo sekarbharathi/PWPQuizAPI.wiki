@@ -65,13 +65,12 @@ A really short version of an overview for the RESTful Web API could be:
 The API allow users to access quizzes while on allow authorized entitties to edit/updating the quiz ensuring security.
 
 ### Motivation
-Quizzes are a great way to help people learn by testing their knowledge and analyzing what they’ve studied. This API is designed to support active learning by  providing quizzes on different topics while managing quizzes and having a clear system in place. 
+Quizzes are an effective tool for learning, allowing users to test and reinforce their knowledge. This API is designed to foster active learning by providing quizzes across various topics and ensuring efficient management of quizzes. Key motivations include:
 
-    1.Making it easy to organize quizzes by category and level.
-    
-    2.Providing a simple way to access and update quiz data.
-    
-    3.Ensuring only authorized people can make changes to the quizzes.
+* Quizzes are categorized by topic and difficulty level, helping users find relevant content based on their interests and knowledge level.
+
+
+* The API provides an easy way to access quizzes and update quiz data, ensuring seamless interaction for both users and administrators.
 
 #### Relation Between Questions and Quizzes
 
