@@ -90,7 +90,7 @@ A quiz is a collection of questions that are designed to assess a user’s knowl
 **Categorization:** Quizzes are grouped under categories, helping users quickly find quizzes relevant to their interests.
 
 
-**Difficulty Levels:** Categories can also include quizzes of different difficulty levels to cater to a range of users, from beginners to experts.
+**Difficulty Levels:** Categories can also include quizzes of different difficulty levels to cater to a range of users, from easy to hard.
 
 
 ---
