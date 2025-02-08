@@ -234,34 +234,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :pencil2: 
 
 
-### Quizlet 
-
-The Quizlet API is a widely used service for managing and accessing flashcards and study sets. While its primary focus is on flashcards, it provides similar functionality related to quizzes and learning.
-
-#### Functionality
-
-Create and retrieve study sets of terms and definitions.
-
-Organize study sets by categories or subjects.
-
-API allows users to retrieve sets by keyword, difficulty, and more.
-
-#### API Type
-
-The Quizlet API is a REST API which supports Create, Read, Update, and Delete operations.
-
-Website https://quizapp.yashshrestha.net/
-
-This is a simple JavaScript Quiz App that fetches questions from the Open Trivia Database API, allowing users to select quiz categories, difficulty levels, and view their score at the end.
-
-Features:
-Users can choose a quiz category.
-Users can select the difficulty (easy, medium, hard).
-Users can navigate through questions using "Next" and "Previous" buttons.
-After answering, if the user answers incorrectly, the correct answer is shown.
-Users cannot move to the next question without selecting an answer.
-At the end of the quiz, the user sees their total score.
-
 ### Trivia API
 
 The Open Trivia Database API is a free REST API that provides a vast collection of trivia questions across various topics. It allows users to fetch questions by category and difficulty, making it similar to the functionality we intend to offer with our Quiz API.
@@ -317,6 +289,81 @@ Users cannot move to the next question without selecting an answer.
 
 
 At the end of the quiz, the user sees their total score.
+
+
+### QuizAPI
+
+The QuizAPI provides access to a range of quiz-related data, including quiz questions, categories, types, and difficulty levels. It allows users to integrate quizzes into applications and interact with them via API requests. It supports multiple question formats, including multiple-choice and true/false, making it versatile for various quiz applications.
+
+### Documentation
+https://quizapi.io/docs/1.0/overview
+
+### API Type
+Quiz API is a simple HTTP REST API for technical quizzes
+
+### API endpoint
+
+#### Main endpoint
+
+Questions endpoint
+
+/api/v1/questions - returns a specific number of questions for a specific category and difficulty.
+
+#### Helper endpoints
+
+Tags endpoint
+
+/api/v1/tags - returns all available tags. This is how most questions are organized.
+
+Categories endpoint
+
+/api/v1/categories - returns all available categories.
+
+### Example for a question with a specific category and a sepcific difficulty
+
+curl https://quizapi.io/api/v1/questions -G \
+-d apiKey=YOUR_API_KEY \
+-d limit=10 \
+-d category=Linux \
+-d difficulty=easy
+
+### Funtionality
+
+Retrieve Quiz Questions: Allows you to fetch a set of questions with specific parameters like category, difficulty, and question type.
+
+Filter by Category: Allows the selection of quiz questions based on category (e.g., Science, General Knowledge).
+
+Filter by Difficulty: Filters quiz questions by difficulty (easy, medium, hard).
+
+Retrieve Tags: Fetches tags to categorize questions by specific themes or topics.
+
+#### Example Client
+
+Website - https://mernfirst.luckytaorem.epizy.com/
+
+This is a web app built using JavaScript that integrates with the QuizAPI. It allows users to select quiz categories, difficulty levels, and fetch questions to complete the quiz. After finishing, users can view their score.
+
+Features:
+
+Users can choose quiz categories
+
+The quiz contains a total of 10 questions related to the selected category
+
+The quiz only includes multiple-choice questions
+
+Points will not be deducted for incorrect answers.
+
+Users cannot reattempt questions once they have been answered.
+
+The quiz has a time limit of 15 seconds per question.
+
+Un-attempted questions will receive 0 points.
+
+Users can start the quiz by clicking the Start Button after selecting the category.
+
+Total points are displayed at the end of the quiz.
+
+Progress is lost if the page is refreshed.
 
 
 AI Usage - Used ChatGPT for redefining and formatting our content.
