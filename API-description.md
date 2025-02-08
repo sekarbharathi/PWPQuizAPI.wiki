@@ -300,10 +300,20 @@ This is a simple JavaScript Quiz App that fetches questions from the Open Trivia
 
 Features:
 Users can choose a quiz category.
+
+
 Users can select the difficulty (easy, medium, hard).
+
+
 Users can navigate through questions using "Next" and "Previous" buttons.
+
+
 After answering, if the user answers incorrectly, the correct answer is shown.
+
+
 Users cannot move to the next question without selecting an answer.
+
+
 At the end of the quiz, the user sees their total score.
 
 
