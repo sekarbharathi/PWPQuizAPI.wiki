@@ -145,7 +145,7 @@ Each question has multiple possible answers, of which one or more may be correct
 | option_statement | Text | Not Null | The answer choice text | - | - |
 | is_correct | Boolean | Default False | Indicates whether this answer is correct | - | - |
 
-![quizapi_dbdesign](https://github.com/user-attachments/assets/6c406fcb-8b01-41c3-a01d-35a563564bbf)
+![quizapi_db](https://github.com/user-attachments/assets/2a7aee3e-fee4-4cf9-9766-1684fe5a1102)
 *Figure 1: Quiz API Database.*
 ---
 
