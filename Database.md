@@ -194,7 +194,7 @@ Each question has multiple possible answers, of which one or more may be correct
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Documentation|An Vu|60 minutes| 
 |||| 
 |||| 
 |||| 
