@@ -110,7 +110,7 @@ A quiz consists of a set of questions that belong to a particular category.
 | name | String | Not Null | Name of the quiz | - | - |
 | description | Text | - | A brief explanation of the quiz topic | - | - |
 
-#### **Junction Table: QuizCategory**
+#### **Junction Table: quiz_category**
 This table manages the many-to-many relationship between quizzes and categories.
 
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
@@ -127,7 +127,7 @@ A question belongs to one or more quizzes and contains multiple-choice answers.
 | question_statement | Text | Not Null | The question statement | - | - |
 | complex_level | String | Enum('easy', 'medium', 'hard') | Specifies the complexity of the question | - | - |
 
-#### **Junction Table: QuizQuestion**
+#### **Junction Table: quiz_question**
 This table manages the many-to-many relationship between quizzes and questions.
 
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
