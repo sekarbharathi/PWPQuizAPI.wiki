@@ -125,7 +125,7 @@ A question belongs to one or more quizzes and contains multiple-choice answers.
 |--------------|---------|----------------|----------------|-----------------|--------|
 | question_id | Integer | Primary Key | Unique identifier for each question | Unique | Primary Key |
 | question_statement | Text | Not Null | The question statement | - | - |
-| complex_level | Integer | CHECK (1-10) | Specifies the complexity of the question | - | - |
+| complex_level | String | Enum('easy', 'medium', 'hard') | Specifies the complexity of the question | - | - |
 
 #### **Junction Table: QuizQuestion**
 This table manages the many-to-many relationship between quizzes and questions.
