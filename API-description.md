@@ -148,12 +148,23 @@ A question is an item in a quiz designed to evaluate a user's understanding of a
 
 #### Attributes:
 - **Text**: The question statement.
-- **Answer Choices**: A list of all possible answers.
-- **Correct Answers**: One or more correct options.
-- **Difficulty Level**: Specifies the complexity of the question (ranging from 1 to 10).
+- **Difficulty Level**: Specifies the complexity of the question (can be easy,medium,hard ).
 
 #### Relationships:
 - A **question** belongs to one or more **quizzes**.
+- A **question** have more than 2 answers (option).
+- A **question** can have 1 or more correct answers (option).
+
+### Option (Answer)
+Each question has multiple answer choices, with at least one correct option.
+
+#### Attributes:
+- **Text**: The answer choice statement.
+- **Is Correct**: A boolean value indicating whether the choice is correct.
+
+#### Relationships:
+- An **answer choice** is associated with a single **question**.
+
 
 
 ![APIChart](https://github.com/user-attachments/assets/462c381f-3651-4045-a33a-edc60b04447c)
