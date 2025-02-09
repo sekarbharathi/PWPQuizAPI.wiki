@@ -88,6 +88,64 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+## Database Design
+
+### Database Models
+The Quiz API database consists of several related models that store quiz-related data in a structured manner. Below is an overview of each model and its attributes.
+
+#### **Category**
+A category is a classification for quizzes, grouping them based on topic and difficulty.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| category_id | Integer | Primary Key | Unique identifier for each category | Unique | Primary Key |
+| name | String | Unique, Not Null | Title of the category (e.g., "Science", "History") | Unique | - |
+
+#### **Quiz**
+A quiz consists of a set of questions that belong to a particular category.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| quiz_id | Integer | Primary Key | Unique identifier for each quiz | Unique | Primary Key |
+| name | String | Not Null | Name of the quiz | - | - |
+| description | Text | - | A brief explanation of the quiz topic | - | - |
+
+#### **Junction Table: QuizCategory**
+This table manages the many-to-many relationship between quizzes and categories.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Foreign Key to Quiz(quiz_id) |
+| category_id | Integer | Foreign Key | Links to the Category table | - | Foreign Key to Category(category_id) |
+
+#### **Question**
+A question belongs to one or more quizzes and contains multiple-choice answers.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| question_id | Integer | Primary Key | Unique identifier for each question | Unique | Primary Key |
+| question_statement | Text | Not Null | The question statement | - | - |
+| complex_level | Integer | CHECK (1-10) | Specifies the complexity of the question | - | - |
+
+#### **Junction Table: QuizQuestion**
+This table manages the many-to-many relationship between quizzes and questions.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Foreign Key to Quiz(quiz_id) |
+| question_id | Integer | Foreign Key | Links to the Question table | - | Foreign Key to Question(question_id) |
+
+#### **Option**
+Each question has multiple possible answers, of which one or more may be correct.
+
+| **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+|--------------|---------|----------------|----------------|-----------------|--------|
+| option_id | Integer | Primary Key | Unique identifier for each answer choice | Unique | Primary Key |
+| question_id | Integer | Foreign Key | Reference to the question it belongs to | - | Foreign Key to Question(question_id) |
+| option_statement | Text | Not Null | The answer choice text | - | - |
+| is_correct | Boolean | Default False | Indicates whether this answer is correct | - | - |
+
+
 ---
 
 ## Database implementation
