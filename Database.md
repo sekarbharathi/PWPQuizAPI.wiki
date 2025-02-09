@@ -115,8 +115,8 @@ This table manages the many-to-many relationship between quizzes and categories.
 
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
-| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Foreign Key to Quiz(quiz_id) |
-| category_id | Integer | Foreign Key | Links to the Category table | - | Foreign Key to Category(category_id) |
+| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Composite Primary Key, Foreign Key to Quiz(quiz_id) |
+| category_id | Integer | Foreign Key | Links to the Category table | - | Composite Primary Key, Foreign Key to Category(category_id) |
 
 #### **Question**
 A question belongs to one or more quizzes and contains multiple-choice answers.
@@ -132,8 +132,8 @@ This table manages the many-to-many relationship between quizzes and questions.
 
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
-| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Foreign Key to Quiz(quiz_id) |
-| question_id | Integer | Foreign Key | Links to the Question table | - | Foreign Key to Question(question_id) |
+| quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Composite Primary Key, Foreign Key to Quiz(quiz_id) |
+| question_id | Integer | Foreign Key | Links to the Question table | - | Composite Primary Key, Foreign Key to Question(question_id) |
 
 #### **Option**
 Each question has multiple possible answers, of which one or more may be correct.
