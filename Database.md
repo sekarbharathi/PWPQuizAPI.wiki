@@ -185,6 +185,13 @@ Each question has multiple possible answers, of which one or more may be correct
 
 ## Use of AI
 
+**ChatGPT**
+
+Used to refine and debug our code.
+
+Used for coding many to many relationship junction table.
+
+Used for populating the database with sample data.
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
@@ -195,7 +202,7 @@ Each question has multiple possible answers, of which one or more may be correct
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation|An Vu|60 minutes| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Bharathi|2 Hours| 
+|Implementation|Chamudi|2 Hours| 
+|Readme|Bharathi|30 minutes| 
+|Readme|Chamudi|30 minutes| 
