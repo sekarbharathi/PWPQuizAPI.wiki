@@ -151,7 +151,8 @@ Each question has multiple possible answers, of which one or more may be correct
 | option_statement | Text | Not Null | The answer choice text | - | - |
 | is_correct | Boolean | Default False | Indicates whether this answer is correct | - | - |
 
-![quizapi_db](https://github.com/user-attachments/assets/2a7aee3e-fee4-4cf9-9766-1684fe5a1102)
+![quizapi_1](https://github.com/user-attachments/assets/e76e5fd6-6d3d-4ee2-9e3d-35fe8141b50e)
+
 *Figure 1: Quiz API Database.*
 ---
 
