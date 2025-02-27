@@ -99,7 +99,9 @@ A category is a classification for quizzes, grouping them based on topic and dif
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | category_id | Integer | Primary Key | Unique identifier for each category | Unique | Primary Key |
+| category_uuid | String | Unique, Not Null | Unique UUID for each category | Unique | - |
 | name | String | Unique, Not Null | Title of the category (e.g., "Science", "History") | Unique | - |
+
 
 #### **Quiz**
 A quiz consists of a set of questions that belong to a particular category.
