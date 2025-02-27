@@ -99,7 +99,7 @@ A category is a classification for quizzes, grouping them based on topic and dif
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | category_id | Integer | Primary Key | Unique identifier for each category | Unique | Primary Key |
-| category_uuid | String | Unique, Not Null | Unique UUID for each category | Unique | - |
+| category_uuid | String | Unique, Not Null | Unique UUID for each category | Unique | Surrogate Key |
 | name | String | Unique, Not Null | Title of the category (e.g., "Science", "History") | Unique | - |
 
 
@@ -109,6 +109,7 @@ A quiz consists of a set of questions that belong to a particular category.
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | quiz_id | Integer | Primary Key | Unique identifier for each quiz | Unique | Primary Key |
+| quiz_uuid | String | Unique, Not Null | Unique UUID for each quiz | Unique | Surrogate Key |
 | name | String | Not Null | Name of the quiz | - | - |
 | description | Text | - | A brief explanation of the quiz topic | - | - |
 
@@ -126,6 +127,7 @@ A question belongs to one or more quizzes and contains multiple-choice answers.
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | question_id | Integer | Primary Key | Unique identifier for each question | Unique | Primary Key |
+| question_uuid | String | Unique, Not Null | Unique UUID for each question | Unique | Surrogate Key |
 | question_statement | Text | Not Null | The question statement | - | - |
 | complex_level | String | Enum('easy', 'medium', 'hard') | Specifies the complexity of the question | - | - |
 
