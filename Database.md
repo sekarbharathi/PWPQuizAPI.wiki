@@ -99,7 +99,6 @@ A category is a classification for quizzes, grouping them based on topic and dif
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | category_id | Integer | Primary Key | Unique identifier for each category | Unique | Primary Key |
-| unique_id | String (UUID) | Unique, Not Null | Universally Unique Identifier (UUID) for the category | Unique | Surrogate Key |
 | name | String | Unique, Not Null | Title of the category (e.g., "Science", "History") | Unique | - |
 
 
@@ -109,7 +108,7 @@ A quiz consists of a set of questions that belong to a particular category.
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | quiz_id | Integer | Primary Key | Unique identifier for each quiz | Unique | Primary Key |
-| unique_id | String (UUID) | Unique, Not Null | Universally Unique Identifier (UUID) for the quiz | Unique | Surrogate Key |
+| unique_id | String(36) | Unique, Not Null | Universally Unique Identifier (UUID) for the quiz | Unique, Default: generated UUID | Surrogate Key |
 | name | String | Not Null | Name of the quiz | - | - |
 | description | Text | - | A brief explanation of the quiz topic | - | - |
 
@@ -120,6 +119,7 @@ This table manages the many-to-many relationship between quizzes and categories.
 |--------------|---------|----------------|----------------|-----------------|--------|
 | quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Composite Primary Key, Foreign Key to Quiz(quiz_id) |
 | category_id | Integer | Foreign Key | Links to the Category table | - | Composite Primary Key, Foreign Key to Category(category_id) |
+| unique_id | String(36) | Unique, Not Null | Universally Unique Identifier (UUID) | Unique, Default: generated UUID | Surrogate Key |
 
 #### **Question**
 A question belongs to one or more quizzes and contains multiple-choice answers.
@@ -127,7 +127,7 @@ A question belongs to one or more quizzes and contains multiple-choice answers.
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | question_id | Integer | Primary Key | Unique identifier for each question | Unique | Primary Key |
-| unique_id | String (UUID) | Unique, Not Null | Universally Unique Identifier (UUID) for the question | Unique | Surrogate Key |
+| unique_id | String(36) | Unique, Not Null | Universally Unique Identifier (UUID) for the question | Unique, Default: generated UUID | Surrogate Key |
 | question_statement | Text | Not Null | The question statement | - | - |
 | complex_level | String | Enum('easy', 'medium', 'hard') | Specifies the complexity of the question | - | - |
 
@@ -138,6 +138,7 @@ This table manages the many-to-many relationship between quizzes and questions.
 |--------------|---------|----------------|----------------|-----------------|--------|
 | quiz_id | Integer | Foreign Key | Links to the Quiz table | - | Composite Primary Key, Foreign Key to Quiz(quiz_id) |
 | question_id | Integer | Foreign Key | Links to the Question table | - | Composite Primary Key, Foreign Key to Question(question_id) |
+| unique_id | String(36) | Unique, Not Null | Universally Unique Identifier (UUID) | Unique, Default: generated UUID | Surrogate Key |
 
 #### **Option**
 Each question has multiple possible answers, of which one or more may be correct.
@@ -145,7 +146,7 @@ Each question has multiple possible answers, of which one or more may be correct
 | **Attribute** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
 |--------------|---------|----------------|----------------|-----------------|--------|
 | option_id | Integer | Primary Key | Unique identifier for each answer choice | Unique | Primary Key |
-| unique_id | String (UUID) | Unique, Not Null | Universally Unique Identifier (UUID) for the option | Unique | Surrogate Key |
+| unique_id | String(36) | Unique, Not Null | Universally Unique Identifier (UUID) for the option | Unique, Default: generated UUID | Surrogate Key |
 | question_id | Integer | Foreign Key | Reference to the question it belongs to | - | Foreign Key to Question(question_id) |
 | option_statement | Text | Not Null | The answer choice text | - | - |
 | is_correct | Boolean | Default False | Indicates whether this answer is correct | - | - |
