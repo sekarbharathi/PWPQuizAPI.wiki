@@ -59,6 +59,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Resource Name 1       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
+| Resource name           | Resource url                                   | Resource description                   | Supported Methods      | Implemented |
+|------------------------|-----------------------------------------------|---------------------------------------|------------------------|-------------|
+| Categories             | /category/<category_id>                        | Manage quiz categories                | GET, POST, PUT, DELETE | Yes         |
+| Quizzes               | /quiz/<quiz_id>                                | Manage quizzes                        | GET, POST, PUT, DELETE | Yes         |
+|                        | /category/<category_id>/quiz                  | Get quizzes by category               | GET                    | Yes         |
+| Questions             | /question/<question_id>                        | Manage questions                      | GET, POST, PUT, DELETE | Yes         |
+|                        | /quiz/<quiz_id>/questions                     | Get questions for a specific quiz     | GET                    | Yes         |
+|                        | /category/<category_name>/quiz/<quiz_name>/questions | Get filtered questions by complexity from a certain quiz | GET                    | Yes         |
+| | /category/<category_name>/quiz/<quiz_name>/all           | Get all questions from a certain quiz | GET  | Yes         |
+| Authentication        | /login                                         | User authentication                   | POST                   | Yes         |
+
 ---
 
 ## Basic implementation
@@ -147,12 +158,34 @@ In this section it is your responsibility that your API handles requests correct
 Explain briefly how your API meets REST principles. Focus specially in these three principles: <strong>Addressability, Uniform interface, Statelessness</strong>. Provide examples (e.g. how does each HTTP method work in your API). Note that Connectedness will be addressed in more depth in Deadline 4.
 </bloquote>
 
+
 </details>
 
 ---
 
-:pencil2: *Write your text here*
+Our API comply to REST principles: Addressability, Uniform Interface, and Statelessness. Here is detail how they are conformed:
 
+#### **1. Addressability**
+Each resource in the API has a meaningful URL that allows clients to interact with the entities. Every quiz, category and question can be accessed with a structured endpoints:
+
+Example: To get a specific quiz by ID: `\GET /quiz/1`
+
+#### **2. Uniform Interface**
+Our API enforces a consistent format across all resources. Each request identifies a resource using a uniform resource identifier (URI), ensuring clients have all necessary information to retrieve or modify it.
+
+Example: 
+Our resource can be identify by it's id, i.e. `\POST /category/1`, the request identify our resource with id 1.
+The user can access all catagories by, `\GET /category` to get all information of all categories and act on resources further if needed.
+
+#### **3. Statelessness**
+Each request is independent and contains all the necessary information. The server does not store client state.
+
+Example:  
+- Authentication is handled via JWT, requiring the client to send a token with each request:  
+  ```json
+  {
+    "Authorization": "Bearer <token>"
+  }
 ---
 
 ## Extras
@@ -176,6 +209,9 @@ This section lists the additional features that will be graded as part of the AP
 <bloquote>
 Write a short rationale of how URL converters are used, including your thoughts on the possible trade-offs. Go through all URL parameters in your API and describe whether they use a converter, what property is used for converting, or why it's not using a converter.
 </bloquote>
+
+
+
 </details>
 
 ---
@@ -227,11 +263,21 @@ Explain your caching decisions here. Include an explanation for every GET method
 <bloquote>
 Explain your authentication scheme here. Describe the authentication requirements for each resource in your API, and your reasoning for the decisions. In addition, provide a plan for how API keys will be distributed, even if the distribution is not currently implemented.
 </bloquote>
+
+
 </details>
 
 ---
 
-:pencil2: *Write your text here*
+The API uses **JWT (JSON Web Token)** for authentication. When a user logs in with valid credentials (username & password), the API generates a **JWT token**, which is then used to access protected resources.
+
+| Resource  | Authentication Required? | Reason |
+|-----------|-------------------------|--------|
+| Login (`/login`) |  No | Open to all users |
+| Get categories/quizzes/questions |  No | Read access is public |
+| Create, update, delete categories/quizzes/questions |  Yes (Admin only) | Prevents unauthorized changes |
+
+Currently the authentication is only for the admin, so we don't have plan to distribute the API key for users.
 
 ---
 
@@ -246,7 +292,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Documentation|An Vu|90 minutes| 
 |||| 
 |||| 
 |||| 
