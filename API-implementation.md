@@ -234,7 +234,15 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+Our API uses the `jsonschema` library to validate incoming JSON data against predefined schemas. We've defined schemas for:
+
+1. **Login Schema**: Validates that login requests include both username and password fields
+2. **Category Schema**: Ensures category creation/updates include the required name field
+3. **Quiz Schema**: Validates that quiz data includes name and category_id fields
+4. **Question Schema**: Ensures questions have statement, complexity level, quiz ID, and options
+
+Schema validation helps prevent malformed data from corrupting our database and provides clear error messages to API consumers when their requests don't meet the requirements.
+
 
 ---
 
@@ -251,7 +259,20 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Our API implements caching using Flask-Caching to improve performance for frequently accessed resources. 
+
+1. **GET /category** 
+ - Categories rarely change, making them ideal for caching
+ - Cache is manually invalidated when categories are created, updated, or deleted
+
+2. **GET /quiz**
+ - Quiz lists are frequently accessed but don't change often
+ - Cache is manually invalidated when quizzes are created, updated, or deleted
+
+
+The cache is automatically cleared when the related resources are modified through POST, PUT, or DELETE operations, ensuring users always see up-to-date information.
+
+
 
 ---
 
