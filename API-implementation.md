@@ -309,14 +309,26 @@ Currently the authentication is only for the admin, so we don't have plan to dis
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+We provided our database schema, including tables and required API routes.
+
+Initially, we implemented the GET method for fetching data.
+
+We then used ChatGPT to refine and optimize our implementation.
+
+AI helped debug errors, improve query efficiency, and enhance response handling.
+
+Used Deepseek for updating Docstrings.
+
+Used ChatGPT for testing script.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation|An Vu|90 minutes| 
-|||| 
-|||| 
+|API Implementation|Bharathi Sekar|3 Hours| 
+|API Implementation|Chamudi Vidanagama|3 Hours| 
 |||| 
 
 
