@@ -192,35 +192,51 @@ A web application designed for users serves as a client for accessing the Quiz A
 
 #### Functionality
 
-Allows users to browse quiz categories and take individual quizzes.
+Allows users to browse quiz categories and take quizzes.
 
 Provides an interactive interface for selecting quizzes based on topics or difficulty levels.
 
+Displays quiz questions along with multiple answer choices and correct answers where applicable.
+
 #### API Usage
 
-Queries the API to retrieve a list of quiz categories.
+Queries the API to retrieve structured quiz categories, each containing multiple quizzes.
 
-Fetches individual quiz data, including questions and options, for display.
+Fetches quiz data, including questions and associated answer choices, for display.
 
-Ensures users can only view the quizzes by using API's accessibility settings.
-
-Client-side logic handles hidden answers, scoring, and presenting feedback.
+Ensures users can only access quizzes based on API-defined accessibility settings.
 
 ### Service: Quiz Generating System
 
-A backend service acts as an automated quiz management system, integrating with the Quiz API to maintain and update quiz content.
+The Quiz Recommendation System is a machine-to-machine service that automatically fetches quizzes from the Quiz API based on user preferences defined by another system (like a learning management system, mobile app, or external platform). This service helps tailor quiz recommendations based on the user’s performance, interests, and progress.
 
 #### Functionality
 
-Manages quizzes by adding, updating, or deleting content.
+The external system (e.g., learning app) tracks user preferences such as:
 
-Automates bulk operations and ensures quiz data integrity.
+* Quiz categories (e.g., Math, History)
+
+* Difficulty levels (e.g., Easy, Hard)
+
+* User progress (e.g., quizzes already attempted, scores)
+
+The Quiz Recommendation System queries the Quiz API to fetch quizzes that match these preferences.
+
+The system automatically synchronizes with the Quiz API to get the latest available quizzes.
+
+Once quizzes are fetched, the system sends the recommended quizzes back to the external system for display to the user.
 
 #### API Usage
 
-Authenticates access to modify quizzes and categories.
+External System sends user preferences (categories, difficulty levels) to the Quiz Recommendation System.
 
-Validates and synchronizes quiz data for consistency.
+The Quiz Recommendation System queries the Quiz API based on these preferences to retrieve relevant quizzes.
+
+The system fetches quiz data (questions, options, difficulty, etc.) from the Quiz API.
+
+The Quiz API sends back the matching quizzes.
+
+The Recommendation System returns the fetched quizzes to the external system (e.g., learning app), which displays them to the user.
 
 
 
