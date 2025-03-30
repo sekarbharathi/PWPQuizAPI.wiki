@@ -138,7 +138,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: I decide to use HAL, one of the most popular hypermedia type, because of its simplicity and intuitiveness. Keeping things simple is one of a key goal to improve project maintainability. 
+:pencil2: We decided to use HAL, one of the most popular hypermedia type, because of its simplicity and intuitiveness. Keeping things simple is one of a key goal to improve project maintainability. 
 
 THe API are only implement to traverse top down, from parents to child resources, meaning you can only traverse from category => Quiz => Question. This was deliberate:
 
