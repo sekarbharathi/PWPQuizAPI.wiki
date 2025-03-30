@@ -138,8 +138,15 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+:pencil2: I decide to use HAL, one of the most popular hypermedia type, because of its simplicity and intuitiveness. Keeping things simple is one of a key goal to improve project maintainability. 
 
+THe API are only implement to traverse top down, from parents to child resources, meaning you can only traverse from category => Quiz => Question. This was deliberate:
+
+Traverse backward is a bit inefficient for our database, in our database question can belong to multiple quizzes and Quizes can belong to multiple categories,so to traverse backward we need to query the db again to search for all possible ancestors. This is not efficient and bloating the code. The operation can be very costly if client try to retrieve a big list of resources. 
+
+There is probably a better way or framework to do this efficiently, we decide to not implement ineffective code improve maintainability and keep the code efficient.
+
+Despite the unidirectional naviation, the API still have sufficient connectedness with consistent forward navigation and self links.
 
 ---
 
