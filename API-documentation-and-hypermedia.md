@@ -185,7 +185,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>: [Documentation Link]( Link to documentation: https://github.com/sekarbharathi/PWPQuizAPI/blob/main/quiz-api-docs.yaml)</em>
+:pencil2: <em>: [Documentation Link](https://github.com/sekarbharathi/PWPQuizAPI/blob/main/quiz-api-docs.yaml)</em>
 
 
 ---
