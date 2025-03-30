@@ -29,7 +29,7 @@ In this chapter, the students&nbsp;<strong>must modify their API to use hypermed
 
 </details>
 
----
+Link to documentation: https://github.com/sekarbharathi/PWPQuizAPI/blob/main/quiz-api-docs.yaml
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 18 points)</strong>
