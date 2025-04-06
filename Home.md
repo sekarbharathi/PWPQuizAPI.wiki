@@ -1,9 +1,8 @@
 |**Programmable Web Project** <br/>   *Spring 2025*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|**Project title** |  Quiz  |                       
+|Author 1 name|    Bharathi Sekar     |                 
+|Author 2 name|     Chamudi Vidanagama    |                
+|Author 3 name|     An Vu    |                                               
 |Evaluation mode |      |                   
