@@ -196,12 +196,16 @@ For all resources you must cover:
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Used AI for fixing and debugging application code.
+
+Used AI for testing code and fixing test cases.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Testing Code, Application Code fix| Bharathi Sekar| 120 minutes| 
 |||| 
 |||| 
 |||| 
