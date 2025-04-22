@@ -207,5 +207,5 @@ Used AI for testing code and fixing test cases.
 |:------: |:----------:|:----------------:|
 |Testing Code, Application Code fix| Bharathi Sekar| 120 minutes| 
 |Testing Code, State Machine Diagram|Chamudi Vidanagama|120 minutes| 
-|||| 
+|Write Test code, Write application code|An Vu|600 minutes| 
 |||| 
