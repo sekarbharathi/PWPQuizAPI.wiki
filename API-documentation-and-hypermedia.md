@@ -122,7 +122,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *The test suite help me find out that I miss hypermedia for create category.*
+:pencil2: *There was a highly hidden bug that actually on occured in test. The bug was very frustrated to deal with because it's only occured in the test, not when you tried to replicate it. I have to actually read the framework code and search around to find out that flask maintain a context that changed every for every query. To make sure the context is same for every test, the test framework attempt to restore this context for every single test, this actually lead to a bug because this step retrigger the routing of the query lead to multiple errors in multiple tests.*
 
 ---
 ## Justification on Hypermedia Implementation
