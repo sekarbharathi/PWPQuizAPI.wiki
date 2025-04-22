@@ -59,16 +59,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Resource Name 1       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
-| Resource name           | Resource url                                   | Resource description                   | Supported Methods      | Implemented |
-|------------------------|-----------------------------------------------|---------------------------------------|------------------------|-------------|
-| Categories             | /category/<category_id>                        | Manage quiz categories                | GET, POST, PUT, DELETE | Yes         |
-| Quizzes               | /quiz/<quiz_id>                                | Manage quizzes                        | GET, POST, PUT, DELETE | Yes         |
-|                        | /category/<category_id>/quiz                  | Get quizzes by category               | GET                    | Yes         |
-| Questions             | /question/<question_id>                        | Manage questions                      | GET, POST, PUT, DELETE | Yes         |
-|                        | /quiz/<quiz_id>/questions                     | Get questions for a specific quiz     | GET                    | Yes         |
-|                        | /category/<category_name>/quiz/<quiz_name>/questions | Get filtered questions by complexity from a certain quiz | GET                    | Yes         |
-| | /category/<category_name>/quiz/<quiz_name>/all           | Get all questions from a certain quiz | GET  | Yes         |
-| Authentication        | /login                                         | User authentication                   | POST                   | Yes         |
+| Resource name           | Resource url                                                                 | Resource description                                                 | Supported Methods      | Implemented | Notes                                                  |
+|------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------|------------------------|-------------|--------------------------------------------------------|
+| Categories             | /category                                                                    | List all categories or create new                                   | GET, POST              | Yes         |                                                        |
+|                        | /category/<category:category>                                                | Manage specific category (uses name, not ID)                         | GET, PUT, DELETE       | Yes         |                                                        |
+| Quizzes                | /quiz                                                                         | List all quizzes or create new                                       | GET, POST              | Yes         |                                                        |
+|                        | /quiz/<quiz:quiz>                                                             | Manage specific quiz (uses UUID)                                     | GET, PUT, DELETE       | Yes         |                                                        |
+| Category Quizzes       | /category/<category:category>/quizzes                                        | Get quizzes belonging to a specific category                         | GET                    | Yes         |                                                        |
+| Questions              | /question                                                                     | List all questions or create new                                     | GET, POST              | Yes         |                                                        |
+|                        | /question/<question:question>                                                | Manage specific question (uses UUID)                                 | GET, PUT, DELETE       | Yes         |                                                        |
+| Quiz Questions         | /quiz/<quiz:quiz>/questions                                                  | Get all questions for a specific quiz                                | GET                    | Yes         |                                                        |
+| Filtered Questions     | /category/<category_str:category_name>/quiz/<quiz_str:quiz_name>/questions   | Get filtered questions by complexity or add new questions to quiz    | GET, POST              | Yes         | Supports query params question_count and complex_level |
+| All Quiz Questions     | /category/<category_str:category_name>/quiz/<quiz_str:quiz_name>/all         | Get all questions from a specific quiz in a category                 | GET                    | Yes         |                                                        |
+| Authentication         | /login                                                                        | User authentication                                                  | POST                   | Yes         |                                                        |
 
 ---
 
@@ -169,13 +172,13 @@ Our API comply to REST principles: Addressability, Uniform Interface, and Statel
 #### **1. Addressability**
 Each resource in the API has a meaningful URL that allows clients to interact with the entities. Every quiz, category and question can be accessed with a structured endpoints:
 
-Example: To get a specific quiz by ID: `\GET /quiz/1`
+Example: To get a specific quiz by ID: `\GET /quiz/unique_id
 
 #### **2. Uniform Interface**
 Our API enforces a consistent format across all resources. Each request identifies a resource using a uniform resource identifier (URI), ensuring clients have all necessary information to retrieve or modify it.
 
 Example: 
-Our resource can be identify by it's id, i.e. `\POST /category/1`, the request identify our resource with id 1.
+Our resource can be identify by it's id, i.e. `\POST /category/unique_id , the request identify our resource with unique id.
 The user can access all catagories by, `\GET /category` to get all information of all categories and act on resources further if needed.
 
 #### **3. Statelessness**
