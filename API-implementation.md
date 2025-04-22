@@ -220,7 +220,37 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+**CategoryConverter**
+
+Converts URL-encoded category names → Category object.
+
+Checks if category exists (404 if not).
+
+Used in: /category/<category:name>, /category/<category:name>/quizzes.
+
+**QuizConverter**
+
+Validates UUID format & fetches Quiz object.
+
+Used in: /quiz/<quiz:id>, /quiz/<quiz:id>/questions.
+
+**QuestionConverter**
+
+Validates question ID → Question object.
+
+Used in: /question/<question:id>.
+
+**ComplexityConverter**
+
+Ensures complexity is easy|medium|hard.
+
+Used in filtered questions endpoint.
+
+**QuizNameConverter & CategoryStrConverter**
+
+Handles URL-encoded strings (no DB lookup).
+
+Used in endpoints like /category/<category_str:name>/quiz/<quiz_str:name>.
 
 ---
 
