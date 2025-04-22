@@ -149,6 +149,7 @@ In this section it is your responsibility that your API handles requests correct
 :pencil2: we faced an issue when running tests. The problem was due to a missing __init__.py file in the test directory, which caused Python not to recognize the folder as a package. After adding the __init__.py file, the tests worked as expected.
 
 The pylynt tool also help us comply to python coding standard by identifying issues such as extra whitespaces, long lines.
+
 ---
 
 ## REST conformance
