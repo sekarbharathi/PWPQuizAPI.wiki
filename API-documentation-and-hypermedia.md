@@ -206,6 +206,6 @@ Used AI for testing code and fixing test cases.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Testing Code, Application Code fix| Bharathi Sekar| 120 minutes| 
-|||| 
+|Testing Code, Hypermedia Diagram Design|Chamudi Vidanagama|120 minutes| 
 |||| 
 |||| 
