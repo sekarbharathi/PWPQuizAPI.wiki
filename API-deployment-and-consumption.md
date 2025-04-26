@@ -268,6 +268,7 @@ You must provide an architecture diagram of the system ready for production depl
 ---
 
 :pencil2: *Add your diagram here*
+![image](https://github.com/user-attachments/assets/ccae7ca2-b235-4076-a1c1-4119ed534300)
 
 ---
 
