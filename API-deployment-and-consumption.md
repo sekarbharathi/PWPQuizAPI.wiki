@@ -297,6 +297,7 @@ List all components you are using and a description of the role and functionalit
 | **Gunicorn** | WSGI HTTP server for running Python web applications, serving as the application server. | **Necessity**: Manages worker processes efficiently.<br>**Alternatives**: uWSGI, Waitress. |
 | **Supervisor** | Process control system for monitoring and controlling Gunicorn. | **Necessity**: Ensures reliability by monitoring and auto-restarting processes.<br>**Alternatives**: systemd, Docker's restart policies., and Kubernetes actually partly do that for us. |
 | **Nginx** | Web server acting as a reverse proxy in front of Gunicorn. | **Necessity**: Efficiently handles HTTP requests, better serve static files<br>**Alternatives**: Apache HTTP Server, Caddy. |
+|**Azure Container Registry**| Registry service for storing and managing Docker container images |**Necessity**: store container images <br> **Alternatives** GitHub Container Registry, Docker Hub ...|
 
 ---
 
