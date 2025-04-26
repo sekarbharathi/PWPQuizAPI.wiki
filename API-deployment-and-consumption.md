@@ -292,12 +292,11 @@ List all components you are using and a description of the role and functionalit
 
 | Component | Role & Functionality | Necessity & Alternatives |
 |-----------|----------------------|--------------------------|
-| **Docker** | Containerization platform that packages the application and its dependencies, ensuring consistent environments across development and production. | **Necessity**: Provides isolation, consistency, and portability.<br>**Alternatives**: Virtual machines, traditional server deployments. |
-| **Kubernetes (AKS)** | Container orchestration system managing deployment, scaling, and operations of application containers. | **Necessity**: Automates container management, provides scalability.<br>**Alternatives**: Docker Swarm, Amazon ECS. |
-| **Flask** | Python web framework used to build the Quiz API application. | **Necessity**: Provides routing, request handling, and application structure.<br>**Alternatives**: Django, FastAPI. |
+| **Docker** | Containerization platform that packages the application and its dependencies, ensuring consistent environments across development and production. | **Necessity**: Provides isolation, consistency, and portability.<br>**Alternatives**: Virtual machines |
+| **Kubernetes (AKS)** | Container orchestration system managing deployment, scaling, and operations of application containers. | **Necessity**: Automates container management.<br>**Alternatives**: Docker Swarm, Amazon ECS, Google GKE |
 | **Gunicorn** | WSGI HTTP server for running Python web applications, serving as the application server. | **Necessity**: Manages worker processes efficiently.<br>**Alternatives**: uWSGI, Waitress. |
-| **Supervisor** | Process control system for monitoring and controlling Gunicorn. | **Necessity**: Ensures application reliability by monitoring and auto-restarting processes.<br>**Alternatives**: systemd, Docker's restart policies. |
-| **Nginx** | Web server acting as a reverse proxy in front of Gunicorn. | **Necessity**: Efficiently handles HTTP requests, provides buffering.<br>**Alternatives**: Apache HTTP Server, Caddy. |
+| **Supervisor** | Process control system for monitoring and controlling Gunicorn. | **Necessity**: Ensures reliability by monitoring and auto-restarting processes.<br>**Alternatives**: systemd, Docker's restart policies., and Kubernetes actually partly do that for us. |
+| **Nginx** | Web server acting as a reverse proxy in front of Gunicorn. | **Necessity**: Efficiently handles HTTP requests, better serve static files<br>**Alternatives**: Apache HTTP Server, Caddy. |
 
 ---
 
@@ -341,13 +340,13 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+I used AI to teach myself how to deploy on Azure.
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Deployment and document| An Vu| 600 minutes| 
 |||| 
 |||| 
 |||| 
