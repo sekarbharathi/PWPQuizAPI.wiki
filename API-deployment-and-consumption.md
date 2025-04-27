@@ -116,7 +116,59 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+**Use Cases and API Resources**
+
+Browse Content
+
+* View Categories: GET /category
+
+* View Quizzes: GET /quiz
+
+* View Questions: GET /question
+
+* View Category Details: GET /category/{name}
+
+* View Quiz Details: GET /quiz/{unique_id}
+
+* View Question Details: GET /question/{unique_id}
+
+Take a Quiz
+
+* Select Category: GET /category
+
+* Select Quiz: GET /category/{name}/quizzes
+
+* Get Quiz Questions: GET /quiz/{unique_id}/questions
+
+* Submit Answers: (Client-side evaluation)
+
+Admin Management
+
+* Login: POST /login
+
+* Manage Categories
+
+      Create: POST /category
+
+      Update: PUT /category/{name}
+
+      Delete: DELETE /category/{name}
+
+* Manage Quizzes
+
+      Create: POST /quiz
+
+      Update: PUT /quiz/{unique_id}
+
+      Delete: DELETE /quiz/{unique_id}
+
+* Manage Questions
+
+      Create: POST /question
+
+      Update: PUT /question/{unique_id}
+
+      Delete: DELETE /question/{unique_id}
 
 ---
 
