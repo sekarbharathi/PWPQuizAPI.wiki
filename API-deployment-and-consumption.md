@@ -63,7 +63,39 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+QuizApp is a desktop application designed to provide an interactive quiz experience for users while offering comprehensive management capabilities for administrators. Built with Python and PyQt5, the application serves as a client for a RESTful API that handles all quiz-related data operations.
+
+Goals of the Application
+
+* Provide users with an engaging way to test their knowledge through quizzes
+
+* Allow users to browse quiz content by categories, quizzes, and questions
+
+* Offer administrators full CRUD (Create, Read, Update, Delete) capabilities for managing quiz content
+
+* Present a user-friendly interface with intuitive navigation
+
+Why Users Would Use This Application
+
+* For learners - To challenge themselves with quizzes on various topics at different difficulty levels
+
+* For educators - To create and manage quiz content for teaching purposes
+
+* For knowledge validation - To assess understanding of specific subjects through interactive testing
+
+RESTful API Functionality
+
+The application consumes a RESTful API that provides below functionality.
+
+* User authentication (admin login)
+
+* Category management (CRUD operations)
+
+* Quiz management (CRUD operations)
+
+* Question management (CRUD operations)
+
+* Quiz taking functionality (retrieving questions, submitting answers)
 
 ---
 
