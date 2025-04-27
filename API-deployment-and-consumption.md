@@ -115,8 +115,11 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+### Use Case Diagram
 
-**Use Cases and API Resources**
+![pwp-usecase drawio](https://github.com/user-attachments/assets/8c1313be-0e1e-451e-8bbd-d43a05f7adee)
+
+### Use Cases and API Resources
 
 Browse Content
 
