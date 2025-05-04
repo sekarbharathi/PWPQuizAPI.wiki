@@ -42,12 +42,14 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Chamudi Vidanagama
+## Student name
 ---
 
 
 
 :pencil2: *Write the name of the student that wrote this section*
+
+Chamudi Vidanagama
 
 ---
 ## Future Work
