@@ -108,6 +108,18 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+Several key improvements would be made to enhance design consistency, development efficiency, and maintainability.
+
+One major lesson learned was implementing the API first and then adding hypermedia later, which proved challenging. A better approach would be to design both the core functionality and hypermedia elements simultaneously. Integrating HATEOAS from the beginning ensures that links and relationships are fundamental to the API structure rather than fitted for the API, reducing refactoring efforts and improving consistency.
+
+Another area for improvement is the standardization of API endpoints. The current implementation uses varying route formats, leading to confusion during development and consumption. Adopting a consistent naming convention such as pluralized resource nouns, uniform path parameters, and predictable nested routes—would make the API more intuitive and easier to use.
+
+Additionally, error handling could be more structured if designed early with a standardized response format. Including hypermedia links in error responses would further enhance usability by guiding clients toward valid actions.
+
+Instead of varying response formats (raw data in some endpoints, hypermedia in others), adopting a uniform wrapper (e.g., { data: {}, links: {} }) from day one would simplify client-side parsing. This consistency reduces conditional logic in the client and makes error handling predictable.
+
+For a quiz API, using straightforward, domain-specific link relations (e.g., next-question, submit-answer) instead of generic terms (like self, next) would make the API more intuitive. Clients could hardcode these relations without complex parsing logic.
+
 ---
 
 
