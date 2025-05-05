@@ -71,6 +71,23 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+**Enhanced Query Parameter Support:**
+
+Currently, the API only supports a limited set of query parameters. To make it more user-friendly and efficient, advanced filtering options such as ?category=math&difficulty=easy can be implemented. This allows users to retrieve specific subsets of data without the need for client-side filtering, reducing the amount of data transferred and improving the responsiveness of the client application.
+
+**Admin Access Control for Destructive Operations:**
+
+To strengthen security, destructive operations like DELETE and PUT should be restricted to high-level administrators and only allowed after explicit approval. Meanwhile, standard admins can be granted read-only access along with limited POST permissions. This approach minimizes the risk of accidental or unauthorized changes, protecting critical data while still allowing lower-level users to contribute within defined boundaries.
+
+**Bulk CRUD Operations:**
+
+Implementing API endpoints that support bulk CRUD (Create, Read, Update, Delete) operations for updating and deleting multiple categories—can significantly improve the efficiency of administrative tasks. Bulk operations reduce the number of API calls needed, lower server load, and make the system more scalable, especially when managing large volumes of content.
+
+**Client with Quiz History**
+
+To enhance engagement and learning continuity, the client application can indicate whether a user has previously taken a quiz. Display a “Completed” badge or visual cue to quickly show progress. Maintain a record of quiz attempts in the user’s profile for progress tracking. Optionally show previous scores when retaking a quiz to help users . It helps users avoid repeating, assess their improvement and gives them a clear view of their learning journey. Expand this by storing history server-side via a new endpoint (e.g., GET /users/{id}/attempts) and adding gamification.
+
+
 ---
 
 ## Lessons learnt
