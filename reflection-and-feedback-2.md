@@ -192,7 +192,7 @@ Used ChatGPT to paraphrase and grammar check my content.
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Reflection and Feedback| 45 mI|| 
+|Reflection and Feedback| 45 Minutes|| 
 |||| 
 |||| 
 |||| 
