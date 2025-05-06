@@ -46,9 +46,6 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ---
 
 
-
-:pencil2: *Write the name of the student that wrote this section*
-
 Chamudi Vidanagama
 
 ---
@@ -138,7 +135,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+One of the hardest parts of the project was adding hypermedia links in a clear and consistent way. It took time to understand how to connect different actions and decide where links should go, especially for methods like POST and DELETE. It was also a bit confusing at times to manage the relationships between quizzes, questions, and categories. We had to make a few changes along the way to get things working properly.
+
+The easier parts were setting up the basic API structure and creating the main CRUD functions. Once the base was ready, it was more straightforward to build on top of it. Tools like schema validation and authentication also helped us a lot.
+
+Overall, even though some parts were tricky, we learned a lot about how to design and build a real API. The challenges helped us improve our problem-solving skills and understand how important planning and consistency are in development.
 
 ---
 
@@ -158,7 +159,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Overall, the course was helpful and well-organized. Breaking the project into 6 deliverables made the workload more manageable, and getting feedback after each part was very useful. It helped us improve step by step instead of rushing everything at the end.
+
+The 4 exercise sessions were also helpful in understanding the key concepts and applying them to the project. However, some exercises were quite hard to follow and required a lot of reading and setup before we could actually start doing the tasks. This made them feel a bit overwhelming at times.
+
+Another small issue was that we had limited access to the same CSC virtual machines, and the time limits made it hard to finish things smoothly. Maybe giving more flexibility or access to other environments could help.
+
+Still, the structure of the course and the chance to get feedback often were great. Those are things that should definitely stay the same in future versions of the course.
 
 ---
 
@@ -170,10 +177,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
+ChatGPT was used to rephrase text and improve grammar.
+
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Completing the Reflection and Feedback|60 minutes|| 
 |||| 
 |||| 
 |||| 
