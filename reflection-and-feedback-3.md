@@ -68,12 +68,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 **Enhanced Quiz Analytics**
+
 In the future, we’d like to build more detailed analytics into the API to help users and educators track performance over time. Features like average quiz scores, accuracy rates, and time taken per quiz could offer valuable insights into learning habits. This would help users identify whether they’re doing well and which areas need more practice. It could also be useful for educators to spot trends or common problem areas across different topics.
 
 **Timer Functionality and Quiz Modes**
+
 Adding support for timed quizzes and different quiz modes would make the API much more engaging and useful. For example, a “practice mode” could let users focus on learning without time pressure, while an “exam mode” could simulate real test conditions with a countdown timer and stricter rules. This flexibility would let users choose how they want to learn whether casually or in a more structured way.
 
 **Rate Limiting and Throttling**
+
 To make the API more secure and stable specially if it’s exposed to public or third-party use, we plan to implement rate limiting and throttling. This means setting limits on how many requests a user can make within a certain timeframe. It would help protect the server from being overwhelmed, reduce misuse, and make sure that all users get fair access without performance issues.
 
 ---
@@ -93,8 +96,28 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+As we look back on the project, there are several things we would do differently based on both the feedback we received and our own reflections during development. There were some areas that could have been improved with better planning and a deeper understanding of the API design principles.
 
-:pencil2: *Write here your text*
+**Plan Relationships and Domain Concepts More Carefully**
+
+One big takeaway is that we should have spent more time clearly defining the main concepts in the API, especially the relationships between quizzes, questions, categories, and answers at the very beginning. These were not always well explained in our documentation or diagrams at first, and this made some parts of the API harder to follow. But once we clarify those, we were able to continue without further issues. If we started over, we would clarify these concepts early on and make sure the database and API reflect them consistently.
+
+**Maintain Project Structure and Code Cleanliness**
+
+We learned the importance of organizing the project structure better. For example, including unnecessary files like __pycache__, the virtual environment, and SQLite database in version control cluttered the repo. Next time, we’d set up a proper .gitignore early on and organize our app code into dedicated folders for views, models, and resources to improve clarity and maintainability.
+
+**Testing**
+
+Some of our tests didn’t run correctly from the root folder, and our hypermedia coverage in testing was minimal at first. As we did it again, we made sure our tests are easy to execute in any environment.
+
+**Invest More Time in API Documentation and Client Usability**
+
+While our documentation was mostly complete, we missed a few details like proper parameter grouping and coverage of some response codes (e.g., 415 Unsupported Media Type). Also, some of the diagrams and descriptions of the API's usage could have been clearer specially in terms of how real clients would use it and what services it interacts with. We now realize the importance of writing documentation with the end user in mind.
+
+**Design Hypermedia From the Start**
+
+Hypermedia support was something we added a bit late in the process. Because of that, our implementation ended up with mostly one-way links, and lacked things like method hints or schema details for POST or PUT actions. Looking back, designing our state transitions, custom link relations, and backwards navigation at the beginning would have helped make the hypermedia layer more complete and easier to implement.
+
 
 ---
 
