@@ -186,6 +186,7 @@ These technical hurdles created unnecessary difficulties in what was otherwise a
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 Used ChatGPT to paraphrase and grammar check my content.
+
 ---
 
 ## Resources allocation
