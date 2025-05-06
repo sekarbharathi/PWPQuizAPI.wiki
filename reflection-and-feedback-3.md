@@ -67,9 +67,14 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+**Enhanced Quiz Analytics**
+In the future, we’d like to build more detailed analytics into the API to help users and educators track performance over time. Features like average quiz scores, accuracy rates, and time taken per quiz could offer valuable insights into learning habits. This would help users identify whether they’re doing well and which areas need more practice. It could also be useful for educators to spot trends or common problem areas across different topics.
 
+**Timer Functionality and Quiz Modes**
+Adding support for timed quizzes and different quiz modes would make the API much more engaging and useful. For example, a “practice mode” could let users focus on learning without time pressure, while an “exam mode” could simulate real test conditions with a countdown timer and stricter rules. This flexibility would let users choose how they want to learn whether casually or in a more structured way.
 
-:pencil2: *Write here your text*
+**Rate Limiting and Throttling**
+To make the API more secure and stable specially if it’s exposed to public or third-party use, we plan to implement rate limiting and throttling. This means setting limits on how many requests a user can make within a certain timeframe. It would help protect the server from being overwhelmed, reduce misuse, and make sure that all users get fair access without performance issues.
 
 ---
 
