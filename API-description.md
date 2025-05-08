@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: The Quiz API is a tool for managing and using quizzes in a structured way. It provides functionalities to query, update, and manage quizzes within the system. The API structure the quiz into categories, each containing multiple quizzes, which in turn consist of multiple questions with associated answer choices and correct answers.
 
-The API allow users to access quizzes while on allow authorized entitties to edit/updating the quiz ensuring security.
+The API allows normal users to access and take quizzes, while authorized users can view, create, update, and delete categories, quizzes and questions.
 
 ### Motivation
 Quizzes are an effective tool for learning, allowing users to test and reinforce their knowledge. This API is designed to foster active learning by providing quizzes across various topics and ensuring efficient management of quizzes. Key motivations include:
