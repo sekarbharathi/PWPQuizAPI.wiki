@@ -192,7 +192,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![PWP_GUI drawio](https://github.com/user-attachments/assets/c37446ff-34ed-46be-aa37-b8f80eeebac2)
+
 
 ---
 
