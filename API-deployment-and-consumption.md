@@ -438,14 +438,19 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
 I used AI to teach myself how to deploy on Azure.
+We used DeepSeek for client design and brainstorming.
+For using Hypermedia and Schema in the client we used ChatGPT.
+For debugging and designing the ui we used multiple AIs like ChatGPT, DeepSeek and Claude.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Deployment and document| An Vu| 600 minutes| 
-|||| 
+|Client Implementation and Testing|Bharathi Sekar|6 hours| 
 |||| 
 |||| 
 |||| 
