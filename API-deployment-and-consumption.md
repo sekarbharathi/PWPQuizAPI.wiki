@@ -446,11 +446,16 @@ For debugging and designing the ui we used multiple AIs like ChatGPT, DeepSeek a
 
 ---
 
+### References  
+- **Client Design**: DeepSeek (2024). Architectural brainstorming. [https://deepseek.com]  
+- **Hypermedia/Schema**: ChatGPT (OpenAI, 2024). Implementation guidance. [https://chat.openai.com]  
+- **Debugging/UI**: Multi-AI collaboration (ChatGPT, DeepSeek, Claude, 2024).  
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Deployment and document| An Vu| 600 minutes| 
 |Client Implementation and Testing|Bharathi Sekar|6 hours| 
-|||| 
+|Client Design, Description and Testing | Chamudi Vidanagama | 6 hours| 
 |||| 
 |||| 
