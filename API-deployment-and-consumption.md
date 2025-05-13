@@ -125,12 +125,12 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 | Use Case             | Description                                               | API Resource(s)                                |
 |----------------------|-----------------------------------------------------------|------------------------------------------------|
-| Browse Categories    | View all available quiz categories                        | `GET /category`                                |
-| View Category Details| See details of a specific category including its quizzes  | `GET /category/{name}`                         |
-| Browse Quizzes       | View all available quizzes                                | `GET /quiz`                                    |
-| View Quiz Details    | See details of a specific quiz including its questions    | `GET /quiz/{unique_id}`                        |
-| Browse Questions     | View all available questions                              | `GET /question`                                |
-| View Question Details| See details of a specific question including options      | `GET /question/{unique_id}`                    |
+| Browse Content - View Categories    | View all available quiz categories                        | `GET /category`                                |
+| Browse Content - View Category Details| See details of a specific category including its quizzes  | `GET /category/{name}`                         |
+| Browse Content - Browse Quizzes       | View all available quizzes                                | `GET /quiz`                                    |
+| Browse Content - View Quiz Details    | See details of a specific quiz including its questions    | `GET /quiz/{unique_id}`                        |
+| Browse Content - Browse Questions     | View all available questions                              | `GET /question`                                |
+| Browse Content - View Question Details| See details of a specific question including options      | `GET /question/{unique_id}`                    |
 | Take a Quiz          | Complete a quiz by answering questions                    | `GET /quiz/{unique_id}`, `GET /question`       |
 
 ---
@@ -147,7 +147,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ### API Resource Mapping
 
-The application follows RESTful principles with these main resources:
+The application follows RESTful principles with these main resources,
 
 #### Category Resource: `/category`
 - `GET` – List all categories
@@ -174,7 +174,7 @@ The application follows RESTful principles with these main resources:
 
 ### HATEOAS Support
 
-The client application uses **hypermedia controls (`_links`)** to discover and navigate between resources dynamically, following the **HATEOAS** principle. Each main functionality in the GUI maps to one or more of these API resources via these hypermedia links.
+The client application uses hypermedia controls (`_links`) to find and navigate between resources dynamically, following the HATEOAS principle. Each main functionality in the GUI maps to one or more of these API resources via hypermedia links.
 
 
 ---
