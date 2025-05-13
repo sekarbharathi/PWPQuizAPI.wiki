@@ -132,8 +132,6 @@ Provide a use case diagram of your application. For each case, specify which is 
 | Browse Questions     | View all available questions                              | `GET /question`                                |
 | View Question Details| See details of a specific question including options      | `GET /question/{unique_id}`                    |
 | Take a Quiz          | Complete a quiz by answering questions                    | `GET /quiz/{unique_id}`, `GET /question`       |
-| View Quiz Results    | See score and performance after completing a quiz         | _(Client-side calculation)_                    |
-| View Quiz History    | Review past quiz attempts                                 | _(Client-side storage)_                        |
 
 ---
 
