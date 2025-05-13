@@ -226,7 +226,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Admin Screen Workflow 
 ![3ScreenWorkFlow drawio](https://github.com/user-attachments/assets/671f58d1-3525-4eff-99dc-08c03b8c361b)
 
-## Category Management Screen Workflow 
+## Admin Management Screen Workflow 
 ![4ScreenWorkFlow drawio](https://github.com/user-attachments/assets/b49cd137-218a-4220-91f0-4b1a85e5f1a4)
 
 
