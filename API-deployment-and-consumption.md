@@ -213,7 +213,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-![ScreenWorkFlow drawio](https://github.com/user-attachments/assets/a3482bbc-5b97-456e-b332-c2050d1cf7d6)
+![1ScreenWorkFlow drawio](https://github.com/user-attachments/assets/6061a641-29d0-43ca-8a04-92d4f7658752)
+![2ScreenWorkFlow drawio](https://github.com/user-attachments/assets/49505a3e-a697-46a8-892b-a3d2e5a96f1b)
+![3ScreenWorkFlow drawio](https://github.com/user-attachments/assets/671f58d1-3525-4eff-99dc-08c03b8c361b)
+
 
 ## Client implementation
 
