@@ -121,57 +121,63 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ### Use Cases and API Resources
 
-Browse Content
+#### User Functionalities
 
-* View Categories: GET /category
+| Use Case             | Description                                               | API Resource(s)                                |
+|----------------------|-----------------------------------------------------------|------------------------------------------------|
+| Browse Categories    | View all available quiz categories                        | `GET /category`                                |
+| View Category Details| See details of a specific category including its quizzes  | `GET /category/{name}`                         |
+| Browse Quizzes       | View all available quizzes                                | `GET /quiz`                                    |
+| View Quiz Details    | See details of a specific quiz including its questions    | `GET /quiz/{unique_id}`                        |
+| Browse Questions     | View all available questions                              | `GET /question`                                |
+| View Question Details| See details of a specific question including options      | `GET /question/{unique_id}`                    |
+| Take a Quiz          | Complete a quiz by answering questions                    | `GET /quiz/{unique_id}`, `GET /question`       |
+| View Quiz Results    | See score and performance after completing a quiz         | _(Client-side calculation)_                    |
+| View Quiz History    | Review past quiz attempts                                 | _(Client-side storage)_                        |
 
-* View Quizzes: GET /quiz
+---
 
-* View Questions: GET /question
+#### Administrator Functionalities
 
-* View Category Details: GET /category/{name}
+| Use Case             | Description                                               | API Resource(s)                                |
+|----------------------|-----------------------------------------------------------|------------------------------------------------|
+| Admin Login          | Authenticate as administrator                             | `POST /login`                                  |
+| Manage Categories    | Create, update, or delete categories                      | `POST /category`, `PUT /category/{name}`, `DELETE /category/{name}` |
+| Manage Quizzes       | Create, update, or delete quizzes                         | `POST /quiz`, `PUT /quiz/{unique_id}`, `DELETE /quiz/{unique_id}`   |
+| Manage Questions     | Create, update, or delete questions with options          | `POST /question`, `PUT /question/{unique_id}`, `DELETE /question/{unique_id}` |
 
-* View Quiz Details: GET /quiz/{unique_id}
 
-* View Question Details: GET /question/{unique_id}
+### API Resource Mapping
 
-Take a Quiz
+The application follows RESTful principles with these main resources:
 
-* Select Category: GET /category
+#### Category Resource: `/category`
+- `GET` – List all categories
+- `POST` – Create a new category
+- `PUT` – Update an existing category
+- `DELETE` – Delete a category
 
-* Select Quiz: GET /category/{name}/quizzes
+#### Quiz Resource: `/quiz`
+- `GET` – List all quizzes
+- `POST` – Create a new quiz
+- `PUT` – Update an existing quiz
+- `DELETE` – Delete a quiz
 
-* Get Quiz Questions: GET /quiz/{unique_id}/questions
+#### Question Resource: `/question`
+- `GET` – List all questions
+- `POST` – Create a new question
+- `PUT` – Update an existing question
+- `DELETE` – Delete a question
 
-* Submit Answers: (Client-side evaluation)
+#### Authentication: `/login`
+- `POST` – Authenticate admin and receive token
 
-Admin Management
+---
 
-* Login: POST /login
+### HATEOAS Support
 
-* Manage Categories
+The client application uses **hypermedia controls (`_links`)** to discover and navigate between resources dynamically, following the **HATEOAS** principle. Each main functionality in the GUI maps to one or more of these API resources via these hypermedia links.
 
-      Create: POST /category
-
-      Update: PUT /category/{name}
-
-      Delete: DELETE /category/{name}
-
-* Manage Quizzes
-
-      Create: POST /quiz
-
-      Update: PUT /quiz/{unique_id}
-
-      Delete: DELETE /quiz/{unique_id}
-
-* Manage Questions
-
-      Create: POST /question
-
-      Update: PUT /question/{unique_id}
-
-      Delete: DELETE /question/{unique_id}
 
 ---
 
@@ -216,6 +222,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ![1ScreenWorkFlow drawio](https://github.com/user-attachments/assets/6061a641-29d0-43ca-8a04-92d4f7658752)
 ![2ScreenWorkFlow drawio](https://github.com/user-attachments/assets/26bff345-676e-40e9-8f07-d028b850deab)
 ![3ScreenWorkFlow drawio](https://github.com/user-attachments/assets/671f58d1-3525-4eff-99dc-08c03b8c361b)
+![4ScreenWorkFlow drawio](https://github.com/user-attachments/assets/b49cd137-218a-4220-91f0-4b1a85e5f1a4)
+
 
 
 ## Client implementation
