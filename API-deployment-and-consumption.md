@@ -117,7 +117,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ### Use Case Diagram
 
-![pwp-usecase drawio](https://github.com/user-attachments/assets/8c1313be-0e1e-451e-8bbd-d43a05f7adee)
+![pwp-usecase drawio (1)](https://github.com/user-attachments/assets/f4ec6d30-4a6f-4162-9f36-0c2f4aaf41ea)
 
 ### Use Cases and API Resources
 
@@ -217,9 +217,16 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
+## Browse Content Screen Workflow 
 ![1ScreenWorkFlow drawio](https://github.com/user-attachments/assets/6061a641-29d0-43ca-8a04-92d4f7658752)
+
+## Take a Quiz Screen Workflow 
 ![2ScreenWorkFlow drawio](https://github.com/user-attachments/assets/26bff345-676e-40e9-8f07-d028b850deab)
+
+## Admin Screen Workflow 
 ![3ScreenWorkFlow drawio](https://github.com/user-attachments/assets/671f58d1-3525-4eff-99dc-08c03b8c361b)
+
+## Category Management Screen Workflow 
 ![4ScreenWorkFlow drawio](https://github.com/user-attachments/assets/b49cd137-218a-4220-91f0-4b1a85e5f1a4)
 
 
