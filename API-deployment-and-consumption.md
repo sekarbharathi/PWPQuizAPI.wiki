@@ -192,7 +192,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-![PWP_GUI drawio](https://github.com/user-attachments/assets/c37446ff-34ed-46be-aa37-b8f80eeebac2)
+![PWP_GUI drawio](https://github.com/user-attachments/assets/6166a2ce-5001-4084-8433-51015d026c47)
 
 
 ---
@@ -213,7 +213,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![ScreenWorkFlow drawio](https://github.com/user-attachments/assets/a3482bbc-5b97-456e-b332-c2050d1cf7d6)
 
 ## Client implementation
 
