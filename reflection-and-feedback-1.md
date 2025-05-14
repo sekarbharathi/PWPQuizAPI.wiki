@@ -42,7 +42,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Student name
+## Vu Quoc An
 ---
 
 
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I would try to use better code to improve the code readiness, especcially the Hypermedia. I would use some framework to do Hypermedia instead of try manually code it.
 
 ---
 
@@ -87,7 +87,11 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+First, I would definitely do the Hypermedia simulataneously with the core API functionality. Clearly Think about the crud opreration and have better "framework" to do it. 
+
+Structure and splitting the code well from the start.
+
+
 
 ---
 
@@ -108,7 +112,12 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The most challenging part was implementing hypermedia controls. It was difficult to understand how to create proper links and state transitions, especially for complex operations like quiz submissions. We spent a lot of time figuring out when to include specific links and how to structure them correctly. And how to implement them.
+
+The easiest part were creating the database schema, we agrere pretty fast on it and implement the database without problem.
+
+
+
 
 ---
 
@@ -121,14 +130,13 @@ Comment where you encountered the main difficulties while doing your project wor
 <bloquote>
 Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
 
-
+To be honest I think hypermedia was a bit outdate?! That part probably could be leave out of hte course.
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Write here your text*
 
 ---
 
@@ -137,13 +145,15 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+I use AI to fix some grammar.
+
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Reflection| 30 minutes| 
 |||| 
 |||| 
 |||| 
